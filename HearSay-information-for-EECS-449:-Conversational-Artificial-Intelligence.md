@@ -2,7 +2,7 @@ Hello Professor Mars and Roland! We couldn't submit the demo-link, slide-deck, a
 
 [Our recorded demo](https://drive.google.com/file/d/1bSGs0RbDD1YxVEavffKn0ABsXGhVX2Si/view)
 
-[Our slide-deck](https://docs.google.com/presentation/d/1Yl1bsPxSjmucr1GSGXSoQPkCBXynb5sLoTUjjfdTaeY/edit?usp=sharing)
+[Our slide-deck](https://drive.google.com/file/d/1xWBc9s5vIglM51xIhp7EsndgOnGG9FEy/view?usp=sharing)
 
 Relevant implementation code:
 * HearSay/*.py
